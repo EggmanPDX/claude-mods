@@ -18,6 +18,11 @@
       "name": "reflect",
       "source": "./mods/reflect",
       "description": "/reflect: session review against the accountability rules."
+    },
+    {
+      "name": "stale-pointers",
+      "source": "./mods/stale-pointers",
+      "description": "Checks that the paths, commands and skills named in your CLAUDE.md files still exist."
     }
   ],
   "description": "Egg's Claude Code mods."
