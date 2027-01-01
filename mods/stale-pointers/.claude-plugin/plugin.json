@@ -1,0 +1,6 @@
+{
+  "name": "stale-pointers",
+  "version": "0.1.0",
+  "description": "Checks that the paths, slash commands and skills named in your CLAUDE.md files still exist. /pointers for the report; a toast at session start when something is stale.",
+  "author": { "name": "Gregg Eiler" }
+}
